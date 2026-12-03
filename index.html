@@ -26,86 +26,7 @@
 }
 </script>
 
-<style>
-  :root{
-    --ink:#1d2228; --muted:#5b6470; --line:#e3e1dc; --bg:#faf8f4; --card:#ffffff;
-    --accent:#c4672b; --accent-dark:#9f501f; --dark:#22272e;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
-  a{color:inherit}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-
-  /* header */
-  header{position:sticky;top:0;z-index:10;background:rgba(250,248,244,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-  .logo{font-weight:800;font-size:19px;letter-spacing:.3px;text-decoration:none}
-  .logo span{color:var(--accent)}
-  .nav ul{display:flex;gap:24px;list-style:none}
-  .nav ul a{text-decoration:none;color:var(--muted);font-size:15px}
-  .nav ul a:hover{color:var(--ink)}
-  .nav .phone{font-weight:700;text-decoration:none;white-space:nowrap}
-  @media(max-width:820px){.nav ul{display:none}}
-
-  /* hero */
-  .hero{background:var(--dark);color:#fff;padding:84px 0 72px}
-  .hero .tag{display:inline-block;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:#f0b48a;margin-bottom:18px}
-  .hero h1{font-size:clamp(30px,5vw,50px);line-height:1.12;max-width:760px;margin-bottom:20px}
-  .hero p{font-size:19px;color:#c9ced6;max-width:640px;margin-bottom:32px}
-  .btns{display:flex;flex-wrap:wrap;gap:12px}
-  .btn{display:inline-block;padding:15px 26px;border-radius:8px;font-weight:700;text-decoration:none;font-size:16px}
-  .btn-main{background:var(--accent);color:#fff}
-  .btn-main:hover{background:var(--accent-dark)}
-  .btn-ghost{border:1.5px solid #5d6672;color:#fff}
-  .btn-ghost:hover{border-color:#fff}
-  .facts{display:flex;flex-wrap:wrap;gap:36px;margin-top:52px;padding-top:28px;border-top:1px solid #39404a}
-  .facts div{font-size:15px;color:#aab2bd}
-  .facts b{display:block;color:#fff;font-size:20px}
-
-  section{padding:76px 0}
-  h2{font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin-bottom:14px}
-  .lead{color:var(--muted);max-width:680px;margin-bottom:40px}
-
-  /* services */
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px}
-  .card h3{font-size:19px;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:15.5px}
-  .card .num{color:var(--accent);font-weight:800;font-size:14px;margin-bottom:10px;display:block}
-
-  /* steps */
-  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
-  .step{border-top:3px solid var(--accent);padding-top:16px}
-  .step::before{counter-increment:s;content:"0" counter(s);font-weight:800;color:var(--accent);font-size:14px}
-  .step h3{font-size:18px;margin:6px 0}
-  .step p{color:var(--muted);font-size:15.5px}
-
-  /* terms */
-  .terms{background:var(--dark);color:#fff}
-  .terms .lead{color:#aab2bd}
-  .terms .card{background:#2b313a;border-color:#3a414c}
-  .terms .card p{color:#c2c9d2}
-
-  /* faq */
-  details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin-bottom:10px}
-  summary{font-weight:700;cursor:pointer;list-style:none}
-  summary::after{content:"+";float:right;color:var(--accent);font-size:20px;line-height:1}
-  details[open] summary::after{content:"–"}
-  details p{margin-top:10px;color:var(--muted)}
-
-  /* contacts */
-  .contact{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start}
-  @media(max-width:820px){.contact{grid-template-columns:1fr}}
-  .contact-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px}
-  .contact-box dl{display:grid;grid-template-columns:120px 1fr;gap:12px 16px}
-  .contact-box dt{color:var(--muted);font-size:15px}
-  .contact-box dd{font-weight:600}
-
-  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
-
-  .wa-float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:14px 20px;border-radius:40px;box-shadow:0 6px 18px rgba(0,0,0,.18);font-size:15px;z-index:20}
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
@@ -145,12 +66,12 @@
     <h2>Отделочные работы, которые мы выполняем</h2>
     <p class="lead">Берём объект целиком или отдельные виды работ. Работаем на новостройках, вторичном жилье и коммерческих объектах в Алматы и Алматинской области.</p>
     <div class="grid">
-      <div class="card"><span class="num">01</span><h3>Штукатурка стен и потолков</h3><p>Штукатурка по блоку, кирпичу и бетону, штукатурка колонн, ригелей и потолков, в том числе по сетке.</p></div>
-      <div class="card"><span class="num">02</span><h3>Шпаклёвка и подготовка под покраску</h3><p>Гипсовая шпаклёвка 3–5 мм по штукатурке и ГКЛ, шлифовка, грунтование.</p></div>
-      <div class="card"><span class="num">03</span><h3>Покраска стен и потолков</h3><p>Водоэмульсионная окраска в два слоя: стены, потолки, колонны, ригели.</p></div>
-      <div class="card"><span class="num">04</span><h3>Перегородки</h3><p>Перегородки из ГКЛ в два слоя с минплитой, кладка перегородок из блока СКЦ, с утеплением и штукатуркой по сетке.</p></div>
-      <div class="card"><span class="num">05</span><h3>Укладка плитки</h3><p>Керамическая и глазурованная плитка на стены и пол, плинтус из плитки. Санузлы, кухни, коридоры, МОП.</p></div>
-      <div class="card"><span class="num">06</span><h3>Полы и потолки</h3><p>Линолеум, плинтус ПВХ, подвесные потолки типа «Армстронг» для офисов и коммерческих помещений.</p></div>
+      <a class="card" href="/shtukaturka-sten.html"><span class="num">01</span><h3>Штукатурка стен и потолков</h3><p>Штукатурка по блоку, кирпичу и бетону, штукатурка колонн, ригелей и потолков, в том числе по сетке.</p><span class="more">Подробнее →</span></a>
+      <a class="card" href="/shpaklevka-pokraska.html"><span class="num">02</span><h3>Шпаклёвка и подготовка под покраску</h3><p>Гипсовая шпаклёвка 3–5 мм по штукатурке и ГКЛ, шлифовка, грунтование.</p><span class="more">Подробнее →</span></a>
+      <a class="card" href="/shpaklevka-pokraska.html"><span class="num">03</span><h3>Покраска стен и потолков</h3><p>Водоэмульсионная окраска в два слоя: стены, потолки, колонны, ригели.</p><span class="more">Подробнее →</span></a>
+      <a class="card" href="/peregorodki-gkl.html"><span class="num">04</span><h3>Перегородки</h3><p>Перегородки из ГКЛ в два слоя с минплитой, кладка перегородок из блока СКЦ, с утеплением и штукатуркой по сетке.</p><span class="more">Подробнее →</span></a>
+      <a class="card" href="/ukladka-plitki.html"><span class="num">05</span><h3>Укладка плитки</h3><p>Керамическая и глазурованная плитка на стены и пол, плинтус из плитки. Санузлы, кухни, коридоры, МОП.</p><span class="more">Подробнее →</span></a>
+      <a class="card" href="/potolki-poly.html"><span class="num">06</span><h3>Полы и потолки</h3><p>Линолеум, плинтус ПВХ, подвесные потолки типа «Армстронг» для офисов и коммерческих помещений.</p><span class="more">Подробнее →</span></a>
     </div>
   </div>
 </section>
@@ -217,7 +138,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© ТОО «Adal Stroy DY», Алматы. Отделочные работы: штукатурка, шпаклёвка, покраска, плитка, перегородки, потолки, полы.</div>
+  <div class="wrap"><nav><a href="/shtukaturka-sten.html">Штукатурка стен</a><a href="/shpaklevka-pokraska.html">Шпаклёвка и покраска</a><a href="/ukladka-plitki.html">Укладка плитки</a><a href="/peregorodki-gkl.html">Перегородки из ГКЛ и блока</a><a href="/potolki-poly.html">Потолки и полы</a></nav>© ТОО «Adal Stroy DY», Алматы. Отделочные работы: штукатурка, шпаклёвка, покраска, плитка, перегородки, потолки, полы.</div>
 </footer>
 
 <a class="wa-float" href="https://wa.me/77477117583" target="_blank" rel="noopener">WhatsApp</a>

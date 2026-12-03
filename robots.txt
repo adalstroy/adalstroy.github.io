@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adalstroy.github.io/sitemap.xml
